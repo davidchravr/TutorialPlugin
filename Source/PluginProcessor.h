@@ -16,6 +16,8 @@
 class TutorialPluginAudioProcessor  : public juce::AudioProcessor
 {
 public:
+    //====
+    float noteOnVel;
     //==============================================================================
     TutorialPluginAudioProcessor();
     ~TutorialPluginAudioProcessor() override;
